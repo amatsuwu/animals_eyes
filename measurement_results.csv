@@ -1,7 +1,7 @@
-image,measurement,distance_px
-cat_dog_02.jpg,dog_1_eyes_distance,125.4
-cat_dog_02.jpg,cat_1_eyes_distance,57.97
-cat_dog_02.jpg,dog_1_to_cat_1_right_eye_distance,276.38
-cat_dog_01.jpg,dog_1_eyes_distance,82.99
-cat_dog_01.jpg,cat_1_eyes_distance,23.78
-cat_dog_01.jpg,dog_1_to_cat_1_right_eye_distance,374.71
+image,measurement,distance_px,distance_mm
+cat_dog_02.jpg,dog_1_eyes_distance,125.4,627.01
+cat_dog_02.jpg,cat_1_eyes_distance,57.97,289.85
+cat_dog_02.jpg,dog_1_to_cat_1_right_eye_distance,276.38,1381.92
+cat_dog_01.jpg,dog_1_eyes_distance,82.99,414.94
+cat_dog_01.jpg,cat_1_eyes_distance,23.78,118.88
+cat_dog_01.jpg,dog_1_to_cat_1_right_eye_distance,374.71,1873.56
