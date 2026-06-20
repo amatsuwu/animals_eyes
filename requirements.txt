@@ -1,0 +1,5 @@
+# No external dependencies are required for the measure.py script as it only uses built-in Python libraries.
+# However, if using X-AnyLabeling, standard dependencies might include:
+# onnxruntime==1.17.0
+# opencv-python-headless==4.9.0.80
+# PyQt5==5.15.10
