@@ -104,8 +104,7 @@ graph TD
    ```
 
 ## API 文件連結
-此專案目前為本地腳本，無公開 API 路由。若後續將其封裝為 FastAPI / Flask 服務，API 文件將預設部署於：
-- [http://localhost:8000/docs](http://localhost:8000/docs) (Swagger UI)
+此專案目前為本地端執行之資料處理腳本，無需且無提供公開之 API 路由。
 
 ## 測試帳號資訊
 本系統為資料處理腳本，無需帳號密碼登入即可執行。
